@@ -93,9 +93,7 @@ The dashboard provides a clear overview of restaurant performance and food deliv
 
 ## 📷 Dashboard Preview
 
-<img width="100%" alt="Dashboard Preview" src="dashboard.png">
-
-> Add your dashboard screenshot as `dashboard.png` inside the repository.
+<img width="100%" alt="Dashboard Preview" src="Screenshot 2026-06-10 101712.png">
 
 ---
 
@@ -107,27 +105,6 @@ The dashboard provides a clear overview of restaurant performance and food deliv
 * Restaurant concentration is significantly higher in major cities.
 * Customer ratings tend to cluster within a narrow range, indicating generally positive experiences.
 
----
-
-## 📁 Repository Structure
-
-```text
-Swiggy-Restaurant-Dataset-Analysis/
-│
-├── Dataset/
-│   └── swiggy_dataset.csv
-│
-├── Dashboard/
-│   └── Swiggy_Restaurant_Analysis.pbix
-│
-├── Images/
-│   └── dashboard.png
-│
-├── README.md
-│
-└── Documentation/
-    └── Project_Report.pdf
-```
 
 ---
 
